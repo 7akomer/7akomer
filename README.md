@@ -184,7 +184,6 @@ I build **desktop applications where interface, logic, and data work as one syst
 ### `BUILD SOMETHING WORTH DEBUGGING.`
 
 [![Telegram](https://img.shields.io/badge/Telegram-@hakomeriouma-229ED9?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/hakomeriouma)
-[![Upwork](https://img.shields.io/badge/Upwork-Freelance-14A800?style=for-the-badge&logo=upwork&logoColor=white)](https://www.upwork.com/freelancers/~014427a9cd7c4bb486?mp_source=share)
 [![Email](https://img.shields.io/badge/Email-x3propoco2021%40gmail.com-8B5CF6?style=for-the-badge&logo=gmail&logoColor=white)](mailto:x3propoco2021@gmail.com)
 
 </div>
